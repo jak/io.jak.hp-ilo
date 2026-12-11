@@ -19,5 +19,8 @@
   },
   "1.3.0": {
     "en": "Improved connection reliability for iLOs using self-signed certificates, applied security updates, and refreshed the app description with translations in five languages; requires Homey firmware 12.9 or later."
+  },
+  "1.3.1": {
+    "en": "Little bug fixes"
   }
 }
